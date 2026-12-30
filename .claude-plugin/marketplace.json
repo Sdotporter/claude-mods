@@ -1,0 +1,8 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "Sdotporter" },
+  "plugins": [
+    { "name": "smoke-break", "source": "./smoke-break", "description": "A dotted cannabis leaf turning in 3D and a pixel critter with a joint, a bong and a dab rig" },
+    { "name": "matrix-look", "source": "./matrix-look", "description": "Black and phosphor green, with code raining slowly behind the chat" }
+  ]
+}
