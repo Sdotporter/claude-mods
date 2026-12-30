@@ -28,7 +28,7 @@ const screen: ThemeMessageRule = { radius: 2, paddingX: 14, paddingY: 10 }
 export const BASE: ThemeSetArgs = {
   colors: theme,
   overrideColorScheme: 'dark',
-  backdrop: { scene: 'rain', glass: { blur: 6, tint: '#020603', opacity: 0.88 } },
+  backdrop: { scene: 'rain', glass: { blur: 1, tint: '#020603', opacity: 0.5 } },
 }
 
 export const LOOK: ThemeSetArgs = {
